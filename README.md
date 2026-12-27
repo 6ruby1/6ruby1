@@ -11,7 +11,7 @@ I am a Software Engineering student in Melbourne. I work mainly with Java and C+
 
 ```txt
 💬 Language statistics this week:
-From: 12 December 2026 - To: 19 December 2026
+From: 19 December 2026 - To: 26 December 2026
 
 Total Time: 0 secs
 
